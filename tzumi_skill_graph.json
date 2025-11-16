@@ -1,0 +1,49 @@
+{
+  "paths": {
+    "customer_support": {
+      "name": "Customer Support Troubleshooting",
+      "modules": [
+        {
+          "id": "cs_101",
+          "name": "Power And Charging Basics",
+          "description": "Handle basic power and charging issues for smart vacuums and massagers."
+        },
+        {
+          "id": "cs_201",
+          "name": "Connectivity And App Pairing",
+          "description": "Help customers pair devices with the app over Bluetooth or WiFi."
+        }
+      ]
+    },
+    "device_testing_repair": {
+      "name": "Device Testing And Repair",
+      "modules": [
+        {
+          "id": "dr_101",
+          "name": "Safe Intake And Visual Inspection",
+          "description": "Safely intake and inspect returned devices."
+        },
+        {
+          "id": "dr_201",
+          "name": "Functional Testing",
+          "description": "Run basic tests to find the failing component."
+        }
+      ]
+    },
+    "warehouse_returns": {
+      "name": "Warehouse And Returns",
+      "modules": [
+        {
+          "id": "wr_101",
+          "name": "Return Intake And Triage",
+          "description": "Classify returns and decide restock, refurb, or recycle."
+        },
+        {
+          "id": "wr_201",
+          "name": "Scanning And Inventory Updates",
+          "description": "Scan items and update inventory correctly."
+        }
+      ]
+    }
+  }
+}
